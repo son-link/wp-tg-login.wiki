@@ -25,3 +25,15 @@ Si no es así mostrara un mensaje de error, por ejemplo, que el bot no esta asig
 Al pulsar sobre el botón se nos abrirá una ventana emergente que nos pedirá nuestro número de teléfono de nuestra cuenta de Telegram:
 
 ![Ventana emergente de Telegram Login](https://screenshotscdn.firefoxusercontent.com/images/1dab7187-7097-4da5-8b3f-9e5dc80a27e1.png)
+
+Telegram nos avisara del inicio de sesión y nos preguntara si aceptamos o no (en **Android** se puede hacer desde la propia notificación). Aceptamos y nos redigira a una nueva página donde se mostrara lo siguiente:
+
+![Pagina de información del nuevo usuario](https://screenshotscdn.firefoxusercontent.com/images/51f7f1d7-304a-4921-9c7b-08ec544c911c.png)
+
+Pulsamos en el enlace que nos llevara a la pagina para escribir nuestra contraseña, que es la misma que cuando pedimos resetearla, la escribimos, pulsamos en Resetear contraseña y esta creado nuestro usuario.
+
+En caso de que no salga pueden salir varios mensajes de error:
+
+* Los datos NO vienen de Telegram: Este mensaje indica que el Hash de verificación que recibe desde Telegram no coincide. Verifica que has introducido correctamente el token del bot.
+* Datos desactualizados: Esto se debe a que entre que se mando la solicitud hasta que esta a sido aceptada ha traspasado el tiempo máximo de espera (24 horas)
+* Tu cuenta no esta vinculada a ninguna cuenta de Telegram: Esto se da si una cuenta de usuario ya existente no esta vinculada a una de Telegram y los nombres de usuario de ambas son iguales.
