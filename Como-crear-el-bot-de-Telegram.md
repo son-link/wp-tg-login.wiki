@@ -16,9 +16,11 @@ También es recomendable asignar al bot un avatar, por ejemplo, el logotipo de n
 
 Ahora una una vez subido y activado el plugin en el menú del panel de control de WordPress vamos a la opción *Telegram Login*. Una vez dentro escribimos el nombre de usuario del bot y el token que nos proporciono BotFather y pulsamos en Guardar Cambios.
 
-Ahora solo falta comprobar si todo funciona. Para ello cerramos sesión o abrimos otro navegador (o el modo incógnito) y nos vamos al formulario de login de wordpress (por ejemplo, misitio.es/wp-login.php) y deberíamos ver lo siguiente:
+Ahora solo falta comprobar si todo funciona. Para ello podemos ir nuestro perfil dentro del panel de control de WordPress y vincular nuestra cuenta de Telegram.
 
-![Botón de inicio de sesión de Telegram](https://screenshotscdn.firefoxusercontent.com/images/69562fa0-7caf-4ebb-b1df-237e807e627f.png)
+Dentro de el nos debería de salir abajo un botón similar a este:
+
+![Botón de inicio de sesión de Telegram](https://screenshotscdn.firefoxusercontent.com/images/29f9eb99-eb67-441b-ad02-6dbb628c13fa.png)
 
 Si no es así mostrara un mensaje de error, por ejemplo, que el bot no esta asignado a este dominio. En estos casos verifica que introdujiste bien el nombre de usuario del bot y que escribiste bien el dominio cuando se te pidió al usar `/setdomain`. Si no es así vuelve a ejecutarlo.
 
@@ -26,7 +28,9 @@ Al pulsar sobre el botón se nos abrirá una ventana emergente que nos pedirá n
 
 ![Ventana emergente de Telegram Login](https://screenshotscdn.firefoxusercontent.com/images/1dab7187-7097-4da5-8b3f-9e5dc80a27e1.png)
 
-Telegram nos avisara del inicio de sesión y nos preguntara si aceptamos o no (en **Android** se puede hacer desde la propia notificación). Aceptamos y nos redigira a una nueva página donde se mostrara lo siguiente:
+Telegram nos avisara del inicio de sesión y nos preguntara si aceptamos o no (en **Android** se puede hacer desde la propia notificación). Una vez pulsado la ventana se cerrara y nos redigira de nuevo al panel del usuario y ya nos deberia de decir que tenemos la cuenta vinculada y el nombre de usuario de esta:
+
+Si por ejemplo creamos una nueva cuenta, el puglin asignara por defecto el nombre de inicio de sesión del nuevo usuario el de Telegram. Una vez aceptada la solicitud nos redigira a esta pagina:
 
 ![Pagina de información del nuevo usuario](https://screenshotscdn.firefoxusercontent.com/images/51f7f1d7-304a-4921-9c7b-08ec544c911c.png)
 
