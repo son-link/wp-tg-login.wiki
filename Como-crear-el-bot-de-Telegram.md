@@ -24,7 +24,7 @@ Dentro de el nos debería de salir abajo un botón similar a este:
 
 Si no es así mostrara un mensaje de error, por ejemplo, que el bot no esta asignado a este dominio. En estos casos verifica que introdujiste bien el nombre de usuario del bot y que escribiste bien el dominio cuando se te pidió al usar `/setdomain`. Si no es así vuelve a ejecutarlo.
 
-Al pulsar sobre el botón se nos abrirá una ventana emergente que nos pedirá nuestro número de teléfono de nuestra cuenta de Telegram:
+Al pulsar sobre el botón se nos abrirá una ventana emergente que nos pedirá nuestro número de teléfono de nuestra cuenta de Telegram (tranquilo, la API no devuelve tu número de teléfono):
 
 ![Ventana emergente de Telegram Login](https://screenshotscdn.firefoxusercontent.com/images/1dab7187-7097-4da5-8b3f-9e5dc80a27e1.png)
 
