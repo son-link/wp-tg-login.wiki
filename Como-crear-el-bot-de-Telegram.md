@@ -14,7 +14,7 @@ Ahora vamos a indicar a que dominio estará vinculado. Escribimos `/setdomain`. 
 
 También es recomendable asignar al bot un avatar, por ejemplo, el logotipo de nuestro sitio. Para ello escribimos `/setuserpic` Nos pedirá que indiquemos el bot al que se le aplicara como en el paso anterior. Una vez hecho mandamos la imagen del mismo modo que hacemos cuando lo mandamos a un canal, grupo, etc. La imagen debe de ser de al menos 150x150 pixeles.
 
-Ahora una una vez subido y activado el plugin en el menú del panel de control de WordPress vamos a la opción *Telegram Login*. Una vez dentro escribimos el nombre de usuario del bot y el token que nos proporciono BotFather y pulsamos en Guardar Cambios.
+Ahora una una vez subido y activado el plugin en el menú del panel de control de WordPress vamos a la opción *Telegram Login*. Una vez dentro escribimos el nombre de usuario del bot (SIN la @) y el token que nos proporciono BotFather y pulsamos en Guardar Cambios.
 
 Ahora solo falta comprobar si todo funciona. Para ello podemos ir nuestro perfil dentro del panel de control de WordPress y vincular nuestra cuenta de Telegram.
 
@@ -30,14 +30,9 @@ Al pulsar sobre el botón se nos abrirá una ventana emergente que nos pedirá n
 
 Telegram nos avisara del inicio de sesión y nos preguntara si aceptamos o no (en **Android** se puede hacer desde la propia notificación). Una vez pulsado la ventana se cerrara y nos redigira de nuevo al panel del usuario y ya nos deberia de decir que tenemos la cuenta vinculada y el nombre de usuario de esta:
 
-Si por ejemplo creamos una nueva cuenta, el puglin asignara por defecto el nombre de inicio de sesión del nuevo usuario el de Telegram. Una vez aceptada la solicitud nos redigira a esta pagina:
+Si por ejemplo creamos una nueva cuenta, el puglin asignara por defecto el nombre de inicio de sesión del nuevo usuario el de Telegram. Una vez aceptada la solicitud nos mostrara un aviso con un enlace para escribir la nueva contraseña, que es la misma que cuando pedimos resetearla, la escribimos, pulsamos en Resetear contraseña y esta creado nuestro usuario.
 
-![Pagina de información del nuevo usuario](https://screenshotscdn.firefoxusercontent.com/images/51f7f1d7-304a-4921-9c7b-08ec544c911c.png)
-
-Pulsamos en el enlace que nos llevara a la pagina para escribir nuestra contraseña, que es la misma que cuando pedimos resetearla, la escribimos, pulsamos en Resetear contraseña y esta creado nuestro usuario.
-
-En caso de que no salga pueden salir varios mensajes de error:
+En caso de que no salga pueden salir varios mensajes de error, a excepción de los siguientes que solo se mostraran en el log de errores del servidor por seguridad (simplemente el aviso dirá que ocurrió un error al obtener los datos:
 
 * Los datos NO vienen de Telegram: Este mensaje indica que el Hash de verificación que recibe desde Telegram no coincide. Verifica que has introducido correctamente el token del bot.
 * Datos desactualizados: Esto se debe a que entre que se mando la solicitud hasta que esta a sido aceptada ha traspasado el tiempo máximo de espera (24 horas)
-* Tu cuenta no esta vinculada a ninguna cuenta de Telegram: Esto se da si una cuenta de usuario ya existente no esta vinculada a una de Telegram y los nombres de usuario de ambas son iguales.
